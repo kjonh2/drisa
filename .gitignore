@@ -1,0 +1,26 @@
+# Build outputs
+*.exe
+*.obj
+*.o
+*.lib
+*.dll
+*.pdb
+*.ilk
+
+# Models (large files)
+models/*.bin
+models/*.pth
+models/*.ggml
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temp
+temp/
+*.tmp
