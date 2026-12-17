@@ -1,0 +1,7 @@
+{
+  "servers": {
+    "cloudflare": {"type": "streamable-http", "url": "https://mcp.cloudflare.com/mcp"},
+    "github": {"type": "streamable-http", "url": "https://api.githubcopilot.com/mcp/"},
+    "supabase": {"type": "streamable-http", "url": "https://mcp.supabase.com/mcp"}
+  }
+}
